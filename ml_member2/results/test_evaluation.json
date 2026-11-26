@@ -1,0 +1,15 @@
+{
+  "model": "XGBoost",
+  "n_test": 200,
+  "MAE_days": 2.735,
+  "MAE_target": 1.0,
+  "MAE_pass": false,
+  "p95_abs_error_days": 6.6437,
+  "p95_target": 3.0,
+  "p95_pass": false,
+  "RMSE_days": 3.4719,
+  "R2": 0.9629,
+  "mean_error_days": -0.0084,
+  "max_abs_error_days": 11.4276,
+  "member1_status": "Pending"
+}

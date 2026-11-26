@@ -1,0 +1,4 @@
+model,member,cv_MAE_days,cv_MAE_std,status
+XGBoost,Member 2,2.6962,0.0728,Available
+Ridge,Member 1,,,Pending
+GPR,Member 1,,,Pending

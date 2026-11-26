@@ -1,0 +1,15 @@
+{
+  "last_3_fractions": [
+    0.8,
+    0.9,
+    1.0
+  ],
+  "last_3_mae": [
+    2.8159,
+    2.6988,
+    2.6962
+  ],
+  "relative_change_pct": 4.25,
+  "converged": true,
+  "conclusion": "The learning curve has converged: the relative change in MAE over the last 30% of data is only 4.3%. The current dataset size is sufficient for the XGBoost surrogate."
+}

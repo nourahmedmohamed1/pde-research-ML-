@@ -1,0 +1,9 @@
+{
+  "n_original": 1000,
+  "n_censored": 0,
+  "n_failed": 0,
+  "n_clean": 1000,
+  "n_train": 800,
+  "n_test": 200,
+  "censored_case_ids": []
+}

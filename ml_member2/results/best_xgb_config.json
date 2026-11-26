@@ -1,0 +1,8 @@
+{
+  "config_id": 24,
+  "max_depth": 2,
+  "n_estimators": 437,
+  "learning_rate": 0.0678,
+  "mean_MAE_days": 2.6962,
+  "std_MAE_days": 0.0728
+}
